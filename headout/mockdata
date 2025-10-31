@@ -1,0 +1,12 @@
+export interface User {
+  id: string;
+  name: string;
+}
+
+export const mockUsers: User[] = [
+  { id: "uuid-1", name: "Alice" },
+  { id: "uuid-2", name: "Bob" },
+  { id: "uuid-3", name: "Charlie" },
+];
+
+
